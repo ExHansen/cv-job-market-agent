@@ -1,156 +1,156 @@
 {
-  "updated_at_utc": "2026-12-11T16:17:03.845366+00:00",
-  "total_public_jobs": 165,
+  "updated_at_utc": "2026-12-12T15:31:23.003601+00:00",
+  "total_public_jobs": 173,
   "data_engineer_snapshot": {
     "role": "Data Engineer",
     "region": "Indonesia",
-    "snapshot_date": "2026-12-11T16:17:03.373662",
-    "sample_size": 97,
+    "snapshot_date": "2026-12-12T15:31:22.443240",
+    "sample_size": 108,
     "top_mandatory_skills": [],
     "rising_skills": [
       {
         "skill": "SQL",
         "category": "language",
         "job_count": 13,
-        "frequency_pct": 13.4
+        "frequency_pct": 12.0
       },
       {
         "skill": "Python",
         "category": "language",
         "job_count": 10,
-        "frequency_pct": 10.3
+        "frequency_pct": 9.3
       },
       {
         "skill": "Azure",
         "category": "cloud",
         "job_count": 5,
-        "frequency_pct": 5.2
+        "frequency_pct": 4.6
       },
       {
         "skill": "Apache Airflow",
         "category": "orchestration",
         "job_count": 4,
-        "frequency_pct": 4.1
+        "frequency_pct": 3.7
       },
       {
         "skill": "AWS",
         "category": "cloud",
         "job_count": 4,
-        "frequency_pct": 4.1
-      },
-      {
-        "skill": "Git",
-        "category": "dataops",
-        "job_count": 3,
-        "frequency_pct": 3.1
+        "frequency_pct": 3.7
       },
       {
         "skill": "Databricks",
         "category": "warehouse",
         "job_count": 3,
-        "frequency_pct": 3.1
-      },
-      {
-        "skill": "CI/CD",
-        "category": "dataops",
-        "job_count": 3,
-        "frequency_pct": 3.1
-      },
-      {
-        "skill": "Google BigQuery",
-        "category": "warehouse",
-        "job_count": 3,
-        "frequency_pct": 3.1
+        "frequency_pct": 2.8
       },
       {
         "skill": "GCP",
         "category": "cloud",
         "job_count": 3,
-        "frequency_pct": 3.1
+        "frequency_pct": 2.8
+      },
+      {
+        "skill": "Google BigQuery",
+        "category": "warehouse",
+        "job_count": 3,
+        "frequency_pct": 2.8
       },
       {
         "skill": "Snowflake",
         "category": "warehouse",
         "job_count": 3,
-        "frequency_pct": 3.1
+        "frequency_pct": 2.8
+      },
+      {
+        "skill": "Git",
+        "category": "dataops",
+        "job_count": 3,
+        "frequency_pct": 2.8
+      },
+      {
+        "skill": "CI/CD",
+        "category": "dataops",
+        "job_count": 3,
+        "frequency_pct": 2.8
+      },
+      {
+        "skill": "Data Quality",
+        "category": "governance",
+        "job_count": 2,
+        "frequency_pct": 1.9
       },
       {
         "skill": "Dimensional Modeling",
         "category": "modeling",
         "job_count": 2,
-        "frequency_pct": 2.1
-      },
-      {
-        "skill": "LangGraph",
-        "category": "ai_backend",
-        "job_count": 1,
-        "frequency_pct": 1.0
-      },
-      {
-        "skill": "Docker",
-        "category": "dataops",
-        "job_count": 1,
-        "frequency_pct": 1.0
+        "frequency_pct": 1.9
       },
       {
         "skill": "Prefect",
         "category": "orchestration",
         "job_count": 1,
-        "frequency_pct": 1.0
-      },
-      {
-        "skill": "dbt",
-        "category": "transformation",
-        "job_count": 1,
-        "frequency_pct": 1.0
-      },
-      {
-        "skill": "AWS Redshift",
-        "category": "warehouse",
-        "job_count": 1,
-        "frequency_pct": 1.0
+        "frequency_pct": 0.9
       },
       {
         "skill": "Scala",
         "category": "language",
         "job_count": 1,
-        "frequency_pct": 1.0
+        "frequency_pct": 0.9
       },
       {
-        "skill": "Dagster",
-        "category": "orchestration",
+        "skill": "LangGraph",
+        "category": "ai_backend",
         "job_count": 1,
-        "frequency_pct": 1.0
+        "frequency_pct": 0.9
       },
       {
-        "skill": "Data Quality",
-        "category": "governance",
+        "skill": "dbt",
+        "category": "transformation",
         "job_count": 1,
-        "frequency_pct": 1.0
-      },
-      {
-        "skill": "Kubernetes",
-        "category": "dataops",
-        "job_count": 1,
-        "frequency_pct": 1.0
+        "frequency_pct": 0.9
       },
       {
         "skill": "RAG / Vector DB",
         "category": "ai_backend",
         "job_count": 1,
-        "frequency_pct": 1.0
+        "frequency_pct": 0.9
+      },
+      {
+        "skill": "Docker",
+        "category": "dataops",
+        "job_count": 1,
+        "frequency_pct": 0.9
+      },
+      {
+        "skill": "AWS Redshift",
+        "category": "warehouse",
+        "job_count": 1,
+        "frequency_pct": 0.9
+      },
+      {
+        "skill": "Kubernetes",
+        "category": "dataops",
+        "job_count": 1,
+        "frequency_pct": 0.9
       },
       {
         "skill": "Apache Kafka",
         "category": "streaming",
         "job_count": 1,
-        "frequency_pct": 1.0
+        "frequency_pct": 0.9
+      },
+      {
+        "skill": "Dagster",
+        "category": "orchestration",
+        "job_count": 1,
+        "frequency_pct": 0.9
       }
     ],
     "source_breakdown": {
-      "arbeitnow": 6,
       "remotive": 3,
-      "linkedin": 62,
+      "arbeitnow": 9,
+      "linkedin": 70,
       "indeed": 26
     }
   }
