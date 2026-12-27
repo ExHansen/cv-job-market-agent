@@ -1,24 +1,24 @@
 {
-  "updated_at_utc": "2026-12-26T07:08:36.583546+00:00",
-  "total_public_jobs": 292,
+  "updated_at_utc": "2026-12-27T06:59:58.872870+00:00",
+  "total_public_jobs": 295,
   "data_engineer_snapshot": {
     "role": "Data Engineer",
     "region": "Indonesia",
-    "snapshot_date": "2026-12-26T07:08:36.229311",
-    "sample_size": 166,
+    "snapshot_date": "2026-12-27T06:59:58.539848",
+    "sample_size": 167,
     "top_mandatory_skills": [],
     "rising_skills": [
       {
         "skill": "SQL",
         "category": "language",
-        "job_count": 30,
-        "frequency_pct": 18.1
+        "job_count": 32,
+        "frequency_pct": 19.2
       },
       {
         "skill": "Python",
         "category": "language",
-        "job_count": 25,
-        "frequency_pct": 15.1
+        "job_count": 26,
+        "frequency_pct": 15.6
       },
       {
         "skill": "Git",
@@ -51,16 +51,22 @@
         "frequency_pct": 5.4
       },
       {
+        "skill": "Apache Airflow",
+        "category": "orchestration",
+        "job_count": 8,
+        "frequency_pct": 4.8
+      },
+      {
         "skill": "AWS",
         "category": "cloud",
         "job_count": 8,
         "frequency_pct": 4.8
       },
       {
-        "skill": "Apache Airflow",
-        "category": "orchestration",
-        "job_count": 8,
-        "frequency_pct": 4.8
+        "skill": "GCP",
+        "category": "cloud",
+        "job_count": 7,
+        "frequency_pct": 4.2
       },
       {
         "skill": "Databricks",
@@ -69,28 +75,16 @@
         "frequency_pct": 3.6
       },
       {
+        "skill": "Google BigQuery",
+        "category": "warehouse",
+        "job_count": 5,
+        "frequency_pct": 3.0
+      },
+      {
         "skill": "Kubernetes",
         "category": "dataops",
         "job_count": 5,
         "frequency_pct": 3.0
-      },
-      {
-        "skill": "GCP",
-        "category": "cloud",
-        "job_count": 5,
-        "frequency_pct": 3.0
-      },
-      {
-        "skill": "dbt",
-        "category": "transformation",
-        "job_count": 4,
-        "frequency_pct": 2.4
-      },
-      {
-        "skill": "Dimensional Modeling",
-        "category": "modeling",
-        "job_count": 4,
-        "frequency_pct": 2.4
       },
       {
         "skill": "PySpark",
@@ -105,8 +99,8 @@
         "frequency_pct": 2.4
       },
       {
-        "skill": "Google BigQuery",
-        "category": "warehouse",
+        "skill": "dbt",
+        "category": "transformation",
         "job_count": 4,
         "frequency_pct": 2.4
       },
@@ -117,10 +111,10 @@
         "frequency_pct": 1.8
       },
       {
-        "skill": "Apache Kafka",
-        "category": "streaming",
-        "job_count": 2,
-        "frequency_pct": 1.2
+        "skill": "Dimensional Modeling",
+        "category": "modeling",
+        "job_count": 3,
+        "frequency_pct": 1.8
       },
       {
         "skill": "RAG / Vector DB",
@@ -129,16 +123,10 @@
         "frequency_pct": 1.2
       },
       {
-        "skill": "Apache Iceberg",
-        "category": "lakehouse",
-        "job_count": 1,
-        "frequency_pct": 0.6
-      },
-      {
-        "skill": "Terraform",
-        "category": "dataops",
-        "job_count": 1,
-        "frequency_pct": 0.6
+        "skill": "Apache Kafka",
+        "category": "streaming",
+        "job_count": 2,
+        "frequency_pct": 1.2
       },
       {
         "skill": "LangGraph",
@@ -153,8 +141,20 @@
         "frequency_pct": 0.6
       },
       {
-        "skill": "Scala",
-        "category": "language",
+        "skill": "Prefect",
+        "category": "orchestration",
+        "job_count": 1,
+        "frequency_pct": 0.6
+      },
+      {
+        "skill": "Terraform",
+        "category": "dataops",
+        "job_count": 1,
+        "frequency_pct": 0.6
+      },
+      {
+        "skill": "Apache Flink",
+        "category": "streaming",
         "job_count": 1,
         "frequency_pct": 0.6
       }
@@ -162,7 +162,7 @@
     "source_breakdown": {
       "arbeitnow": 30,
       "remotive": 3,
-      "linkedin": 95,
+      "linkedin": 96,
       "indeed": 38
     }
   }
